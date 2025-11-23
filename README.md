@@ -91,3 +91,7 @@ Example Response:
   "predict": "leopard"
 }
 
+You can also access the interactive Swagger documentation at:
+http://127.0.0.1:8002/docs/
+
+
